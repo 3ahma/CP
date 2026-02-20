@@ -1,0 +1,4 @@
+hi: 4 low: 5 mid: 4
+hi: 0 low: 1 mid: 1
+hi: 5 low: 6 mid: 5
+hi: 999999999 low: 1000000000 mid: 999999999

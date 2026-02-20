@@ -1,0 +1,104 @@
+1- https://leetcode.com/problems/reshape-the-matrix/description/
+
+2- https://codeforces.com/problemset/problem/234/C
+
+3- https://codeforces.com/problemset/problem/961/B
+
+4- https://codeforces.com/problemset/problem/1676/E
+
+5- https://codeforces.com/problemset/problem/1690/D
+
+6- https://codeforces.com/problemset/problem/276/C
+
+****************************
+solve using prefix sum
+7- https://codeforces.com/problemset/gymProblem/102961/H
+****************************
+
+8- https://codeforces.com/gym/101532/problem/D
+
+*********************************
+try binary search ? 
+9- https://codeforces.com/problemset/problem/1133/C
+***********************************
+
+*********************************
+solve using backtracking
+10- https://leetcode.com/problems/letter-combinations-of-a-phone-number/?envType=problem-list-v2&envId=backtracking
+***********************************
+11-https://codeforces.com/contest/817/problem/C
+***********************************
+solve using stack and search if BS is possible
+12- https://cses.fi/problemset/task/1645
+
+***********************************
+back to letters problem solution 
+**************************************
+13 - https://cses.fi/problemset/task/1642/
+***************************************
+try math?
+14 - https://codeforces.com/contest/1183/problem/C
+***************************************
+15 - https://codeforces.com/contest/1324/problem/C
+
+**************************************
+16 - https://codeforces.com/contest/1360/problem/C
+**************************************
+17 - https://codeforces.com/contest/1367/problem/C
+
+18- https://codeforces.com/contest/1385/problem/C
+
+19- https://codeforces.com/contest/1538/problem/C
+
+20- https://codeforces.com/contest/1741/problem/C
+
+21- https://codeforces.com/contest/1759/problem/C
+
+***********************************************
+try to solve with an easier method than your solution
+22- https://codeforces.com/contest/1811/problem/C 
+***********************************************
+23- https://leetcode.com/problems/count-the-hidden-sequences/description/?envType=daily-question&envId=2025-04-21
+
+24- https://leetcode.com/problems/container-with-most-water/?envType=problem-list-v2&envId=array
+
+25- https://leetcode.com/problems/3sum/?envType=problem-list-v2&envId=array
+
+26- https://codeforces.com/contest/1872/problem/C
+
+27- https://codeforces.com/contest/1881/problem/C
+
+28- https://codeforces.com/contest/2036/problem/C
+
+29- https://codeforces.com/contest/1907/problem/C
+
+30- https://codeforces.com/contest/1914/problem/C
+
+31- https://onlinejudge.org/external/4/408.pdf
+
+33- https://onlinejudge.org/external/101/10110.pdf
+
+34- https://codeforces.com/group/hTqC3XzK2z/contest/400007/problem/N
+
+35- https://leetcode.com/problems/fair-candy-swap/description/?envType=problem-list-v2&envId=array
+
+// this problem can be solved with something called Convex hull + rotating calipers, search for this 
+36- https://leetcode.com/problems/largest-triangle-area/?envType=problem-list-v2&envId=array
+
+37- https://leetcode.com/problems/projection-area-of-3d-shapes/?envType=problem-list-v2&envId=array
+
+38- https://leetcode.com/problems/surface-area-of-3d-shapes/description/?envType=problem-list-v2&envId=array
+
+39- https://leetcode.com/problems/di-string-match/description/?envType=problem-list-v2&envId=array
+
+40- https://leetcode.com/problems/add-to-array-form-of-integer/description/?envType=problem-list-v2&envId=array
+
+41- https://leetcode.com/problems/largest-perimeter-triangle/description/?envType=problem-list-v2&envId=array
+
+//  try to solve using Binary Search and using (N+M) approach 
+42- https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/?envType=daily-question&envId=2025-12-28
+
+// This problem has a good idea, O(N) complexit and O(1) Space, can you solve it  ? 
+43- https://leetcode.com/problems/n-repeated-element-in-size-2n-array/description/?envType=daily-question&envId=2026-01-02
+
+44- https://leetcode.com/problems/count-binary-substrings/description/?envType=daily-question&envId=2026-02-19
