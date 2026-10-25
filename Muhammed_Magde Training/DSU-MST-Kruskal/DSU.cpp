@@ -29,7 +29,7 @@ int sz[N];
 
 int get_leader(int u){
     if(leader[u] == u) return u;
-    return leader [u] = get_leader(leader[u]);
+    return leader[u] = get_leader(leader[u]);
 }
 
 void make_friends(int u, int v){

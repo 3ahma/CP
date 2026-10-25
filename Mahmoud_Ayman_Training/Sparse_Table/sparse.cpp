@@ -63,7 +63,7 @@ int queryr(int l, int r){
     } 
 }
 
-// this function is O(1), but it works only for operatoins that allow overlapping such as finding max, but it does not work for sum;
+// this function is O(1), but it works only for operatoins that allow overlapping such as finding max, min, gcd, lcm, but it does not work for sum;
 int query2(int l, int r){
     int sz = r-l+1;
     int pow = Log[sz];

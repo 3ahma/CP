@@ -1,0 +1,113 @@
+2. Add Two Numbers
+6. Zigzag Conversion
+15. 3Sum
+16. 3Sum Closest
+17. Letter Combinations of a Phone Number
+33. Search in Rotated Sorted Array
+34. Find First and Last Position of Element in Sorted Array
+45. Jump Game II
+48. Rotate Image
+55. Jump Game
+61. Rotate List
+71. Simplify Path
+80. Remove Duplicates from Sorted Array II
+105. Construct Binary Tree from Preorder and Inorder Traversal
+122. Best Time to Buy and Sell Stock II
+153. Find Minimum in Rotated Sorted Array
+274. H-Index
+788. Rotated Digits
+799. Champagne Tower
+841. Keys and Rooms
+865. Smallest Subtree with all the Deepest Nodes
+874. Walking Robot Simulation
+1161. Maximum Level Sum of a Binary Tree
+1262. Greatest Sum Divisible by Three
+1292. Maximum Side Length of a Square with Sum ≤ Threshold
+1306. Jump Game III
+1339. Maximum Product of Splitted Binary Tree
+1382. Balance a Binary Search Tree
+1390. Four Divisors
+1391. Check if There is a Valid Path in a Grid
+1404. Number of Steps to Reduce a Number in Binary Representation to One
+1415. The k-th Lexicographical String of All Happy Strings of Length n
+1461. Check If a String Contains All Binary Codes of Size K
+1545. Find Kth Bit in Nth Binary String
+1559. Detect Cycles in 2D Grid
+1578. Minimum Time to Make Rope Colorful
+1594. Maximum Non Negative Product in a Matrix
+1653. Minimum Deletions to Make String Balanced
+1674. Minimum Moves to Make Array Complementary
+1680. Concatenation of Consecutive Binary Numbers
+1689. Partitioning Into Minimum Number Of Deci-Binary Numbers
+1722. Minimize Hamming Distance After Swap Operations
+1727. Largest Submatrix With Rearrangements
+1740. Check if Strings Can be Made Equal With Operations II
+1855. Maximum Distance Between a Pair of Values
+1861. Rotating the Box
+1865. Finding Pairs With a Certain Sum
+1871. Jump Game VII
+1877. Minimize Maximum Pair Sum in Array
+1878. Get Biggest Three Rhombus Sums in a Grid
+1888. Minimum Number of Flips to Make the Binary String Alternating
+189. Rotate Array
+1895. Largest Magic Square
+1914. Cyclically Rotating a Grid
+1930. Unique Length-3 Palindromic Subsequences
+1975. Maximum Matrix Sum
+1980. Find Unique Binary String
+2033. Minimum Operations to Make a Uni-Value Grid
+2075. Decode the Slanted Ciphertext
+2126. Destroying Asteroids
+2145. Count the Hidden Sequences
+2161. Partition Array According to Given Pivot
+2196. Create Binary Tree From Descriptions
+2257. Count Unguarded Cells in the Grid
+2536. Increment Submatrices by One
+2615. Sum of Distances
+2627. Debounce
+2654. Minimum Number of Operations to Make All Array Elements Equal to 1
+2657. Find the Prefix Common Array of Two Arrays
+2770. Maximum Number of Jumps to Reach the Last Index
+2807. Insert Greatest Common Divisors in Linked List
+2906. Construct Product Matrix
+2943. Maximize Area of Square Hole in Grid
+2975. Maximum Square Area by Removing Fences From a Field
+2976. Minimum Cost to Convert String I
+3043. Find the Length of the Longest Common Prefix
+3047. Find the Largest Area of Square Inside Two Rectangles
+3070. Count Submatrices with Top-Left Element and Sum Less Than k
+3121. Count the Number of Special Characters II
+3129. Find All Possible Stable Binary Arrays I
+3212. Count Submatrices With Equal Frequency of X and Y
+3217. Delete Nodes From Linked List Present in Array
+3228. Maximum Number of Operations to Move Ones to the End
+3234. Count the Number of Substrings With Dominant Ones
+3296. Minimum Number of Seconds to Make Mountain Height Zero
+3315. Construct the Minimum Bitwise Array II
+3418. Maximum Amount of Money Robot Can Earn
+3453. Separate Squares I
+3488. Closest Equal Element Queries
+3542. Minimum Operations to Convert All Elements to Zero
+3546. Equal Sum Grid Partition I
+3558. Number of Ways to Assign Edge Weights I
+3567. Minimum Absolute Difference in Sliding Submatrix
+3607. Power Grid Maintenance
+3623. Count Number of Trapezoids I
+3629. Minimum Jumps to Reach End via Prime Teleportation
+3634. Minimum Removals to Balance Array
+3635. Earliest Finish Time for Land and Water Rides II
+3650. Minimum Cost Path with Edge Reversals
+3653. XOR After Range Multiplication Queries I
+3660. Jump Game IX
+3689. Maximum Total Subarray Value I
+3713. Longest Balanced Substring I
+3714. Longest Balanced Substring II
+3719. Longest Balanced Subarray I
+3741. Minimum Distance Between Three Equal Elements II
+3742. Maximum Path Score in a Grid
+3751. Total Waviness of Numbers in Range I
+3760. Maximum Substrings With Distinct Start
+3761. Minimum Absolute Distance Between Mirror Pairs
+396.  Rotate Function
+869.      Reordered Power of 2
+11.        Container With Most Water

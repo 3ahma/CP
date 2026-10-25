@@ -1,0 +1,5 @@
+Morris postorder traversal
+Quad-Trees
+K-D Trees
+Topological Sort using Kahn's Algorithm
+Befunge and Esoteric Programming Language

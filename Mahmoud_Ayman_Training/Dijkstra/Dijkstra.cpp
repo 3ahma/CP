@@ -57,6 +57,35 @@ void Dijkstra(int src){
 
 }
 
+int adjMat[N][N];
+
+void Dijkstra(int src){
+    memset(dist, OO , sizeof dist);
+    priority_queue<pair<int,int>, vector<pair<int,int>>, greater<pair<int,int>>> pq;
+    
+    pq.push({0, src}); 
+    dist[src] = 0;
+    
+    while(!pq.empty()){
+       int u = pq.top().second;
+       int d = pq.top().first;
+       pq.pop();
+       
+       if (d > dist[u]) continue;
+       
+       for(int v = 1; v <= n; v++){
+           
+           if(adjMat[u][v] != OO){
+               
+               if(dist[v] > dist[u] + adjMat[u][v]){
+                   dist[v] = dist[u] + adjMat[u][v];
+                   pq.push({dist[v], v});
+               }
+           }
+       } 
+    }
+}
+
 signed main(){
 
    //Fast

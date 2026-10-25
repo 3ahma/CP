@@ -98,7 +98,82 @@ try to solve with an easier method than your solution
 //  try to solve using Binary Search and using (N+M) approach 
 42- https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/?envType=daily-question&envId=2025-12-28
 
-// This problem has a good idea, O(N) complexit and O(1) Space, can you solve it  ? 
+// This problem has a good idea, O(N) complexity and O(1) Space, can you solve it  ? 
 43- https://leetcode.com/problems/n-repeated-element-in-size-2n-array/description/?envType=daily-question&envId=2026-01-02
 
 44- https://leetcode.com/problems/count-binary-substrings/description/?envType=daily-question&envId=2026-02-19
+
+// This problem has two assumptoins, try to solve them both 
+45- https://codeforces.com/contest/1945/problem/C
+
+46- https://leetcode.com/problems/nim-game/
+
+47- https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/?envType=study-plan-v2&envId=top-interview-150
+
+48- https://codeforces.com/contest/584/problem/A
+
+49- https://codeforces.com/contest/682/problem/A
+
+50- https://codeforces.com/contest/1204/problem/A
+
+51- https://codeforces.com/contest/287/problem/B
+
+52- https://www.spoj.com/problems/AGGRCOW/
+
+53- https://codeforces.com/contest/279/problem/B
+
+54- https://codeforces.com/contest/580/problem/B
+
+55- https://leetcode.com/problems/jump-game/?envType=study-plan-v2&envId=top-interview-150
+
+// Return to implicit BFS solution in the following problem
+56- https://leetcode.com/problems/jump-game-ii/description/?envType=study-plan-v2&envId=top-interview-150
+
+57- https://codeforces.com/contest/1688/problem/A
+
+58- https://codeforces.com/problemset/problem/1615/B
+
+59- https://codeforces.com/contest/1682/problem/B
+
+60- https://codeforces.com/gym/103150/problem/I
+
+61- https://codeforces.com/contest/96/problem/B
+
+// This problem can be solved using DP & Trie recheck this solution 
+62- https://acm.timus.ru/problem.aspx?space=1&num=1002
+
+// re-check the weighted DSU solutoin (XORing solution)
+63- https://acm.timus.ru/problem.aspx?space=1&num=1003
+
+64- https://codeforces.com/problemset/problem/1363/C
+
+// the following problem can be solved in 3 different ways
+65- https://acm.timus.ru/problem.aspx?space=1&num=1005
+
+// try solving using floyd warshall
+66- https://acm.timus.ru/problem.aspx?space=1&num=1004
+
+67- https://cses.fi/problemset/task/1194/
+
+68- https://leetcode.com/problems/queries-on-number-of-points-inside-a-circle/description/
+
+69- https://codeforces.com/contest/1800/problem/D
+
+70- https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/description/?envType=daily-question&envId=2026-06-30
+
+71- https://leetcode.com/problems/predict-the-winner/description/?envType=daily-question&envId=2026-08-01
+
+72- https://leetcode.com/problems/stone-game-ix/description/?envType=daily-question&envId=2026-08-16
+
+73- https://leetcode.com/problems/number-of-sets-of-k-non-overlapping-line-segments/description/?envType=daily-question&envId=2026-09-16
+
+74- https://codeforces.com/contest/1520/problem/D#
+
+75- https://leetcode.com/problems/minimum-sum-of-squared-difference/description/?envType=daily-question&envId=2026-10-10
+
+76- https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/description/?envType=daily-question&envId=2026-10-17
+
+// There is a solution using pascal's triangle, check it 
+77- https://vjudge.net/problem/UVA-369
+
+78- https://leetcode.com/problems/minimum-operations-to-sort-a-string/description/?envType=daily-question&envId=2026-10-21
